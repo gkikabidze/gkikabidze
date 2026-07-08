@@ -7,7 +7,7 @@ I design and build **AI-voice, telephony & infrastructure platforms — end-to-e
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-georgekikabidze-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgekikabidze)
 [![Email](https://img.shields.io/badge/Email-gkikabidze%40outlook.com-005FB8?logo=microsoftoutlook&logoColor=white)](mailto:gkikabidze@outlook.com)
 
-> 20+ years in IT · 13+ years leading IT at [ACT](https://act-global.com), one of Georgia's leading market research organizations · AWS Certified Solutions Architect
+> 20+ years in IT · 13+ years leading IT at [ACT](https://act-global.com), one of Georgia's leading market research organizations · AWS Solutions Architect – Associate (New Horizons training)
 
 ---
 
@@ -94,7 +94,7 @@ Self-hosted control plane that turns hand-edited nginx SNI-passthrough / redirec
 **Languages & Frameworks:** PHP 8 (custom MVC) · Python (FastAPI) · Bash · PowerShell · SQL
 **VoIP:** Asterisk 22 (PJSIP realtime, AGI, AMI, func_odbc, AstDB) · FreePBX · WebRTC (sip.js, coturn) · SIP/TLS/SRTP · Wireshark
 **AI & Voice:** ElevenLabs TTS/STT · Google/Azure/Whisper STT · multilingual voice pipelines on telephony audio
-**Cloud & Virtualization:** AWS (certified) · DigitalOcean · VMware ESXi/vSphere · Debian/Ubuntu · Apache · Nginx
+**Cloud & Virtualization:** AWS · DigitalOcean · VMware ESXi/vSphere · Debian/Ubuntu · Apache · Nginx
 **Microsoft:** M365 · Intune / Entra ID · AD DS · GPO · Exchange · DLP/AIP
 **Networking:** MikroTik · Ubiquiti UniFi · VLAN/802.1X · site-to-site VPN · DNS/DDNS
 **Security:** GDPR pseudonymization · AES-256-GCM · TOTP 2FA · fail2ban · least-privilege design · audit logging
